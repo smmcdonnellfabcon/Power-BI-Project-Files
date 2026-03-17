@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/localSettings/1.0.0/schema.json",
+  "remoteArtifacts": [
+    {
+      "reportId": "33f680b9-bfd6-4f4c-b1d8-a3fe537e5ea2"
+    }
+  ],
+  "securityBindingsSignature": "AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAVxTDuKicFkaFzRZ6fW2k7gAAAAACAAAAAAADZgAAwAAAABAAAABvKSSP2polbbB3hi3VIG8jAAAAAASAAACgAAAAEAAAAHKyYZB430sYEjI5J8zmg+BoAgAA0tBeR//MdY/kysIN6t0WhvvjiYr/tNcV7TmpCeUPuXHjRhvfu6rkeLsgNGeCsd1j7+W6PpgDCUa7pcRhhAYJM0G2LfKl8zUu2/SsK3DQKllupun81swFc0GeYazquF0pOJ0ETyX0ujz4xYdXwanu7AQWQVeva02K5rJwPy7jmdiU+IuORYusf10YptrYcwlr71fs5W+lLohGAXDZLiKKgstnXBIJmxf/Epzd6NGIQ3KpHf9Gp3CzW8M1XWCY5ljbwf3nyL5a5fj0AK6AVEV5ha2VPUNnNFmf/Rd/ElhLHXcvefwi6uRb6cUJ4/9YdbH6nj5swTJKfFncm1bdvzaSSvSVaJvsxA42JuV+S8W1QvLLXGQwTfPqbiuTbsWLr4kAI+cchjdmWrx8xZH4ZJFsFvy7Wc8Kihu+mCK9mdFBz91jdm7+7t9ZT+4kpwYuXM6NPcUMS/L0939xjhjhbsb9msos4dbF/oWcsQNh46gfMqW5SBHqz4snrnqVDeME695xFuS5VuPXC0KqqVOsOrOq5vyqteJ4G1ffG88LuRSm8M85jsFe6KV45MaQBrV9axrM+T2BTTtnG9IPnyGsXEbS6jvelnDq4StdnhfWHfdqDIFK5i15iWeCV0a/g4R/XOwsthOL/QB69SLbg93JoFK83bKx1gvWJexfj+r/WrRQ+jGk2LBdQYgeC/HFAIMfUWGRYKY0DzDeky6X5psnJSbSRRdOogKWrbygyDHijhWlM52iS/qD5c/bfoTQ0k7/D8ISQ07x1neFQCOAcQCekJzEd0wd6TY/mNe4a31MJ4sQkYCu0SmUrYraNRQAAAAwBXUBB4fMgjJ74WYooigO6JOSnQ=="
+}
